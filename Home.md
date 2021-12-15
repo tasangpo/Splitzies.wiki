@@ -1,3 +1,3 @@
 Welcome to the Splitzies wiki!
 
-[MVP List]
+[MVP List](https://github.com/tasangpo/Splitzies/wiki/MVP-List)
