@@ -8,6 +8,7 @@ Splitzies is a clone of the website Splitwise. This website allows for users to 
 * Users have the ability to sign up, sign in and log out
 * Allow for demo login to look at the site
 * Sends users to splash page if not logged in
+* Shows errors if logging in with wrong credentials or signing up with invalid name or password
 
 ## 3. Expenses (3 Days) 
 * User can create an expense
