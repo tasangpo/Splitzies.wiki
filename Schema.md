@@ -21,6 +21,51 @@
 |`split_option`   	|string   	|not null   	|
 |`payer_id`   	|integer   	|not null   	|
 |`date`   	|datetime   	|not null   	|
+|`created_at`   	|datetime   	|not null  	|
+|`updated_at`   	|datetime   	|not null  	|
 
 * split option is split equally by default (additional options can be by exact amounts, percentage or shares)
 * expense will have a user who paid (`payer_id`), there will be a joins table that connects all users that will owe the payer.
+
+# `expense_users`
+|column name   	|data type   	|details   	|
+|---	|---	|---	|
+|`id`   	|integer   	|not null, primary key   	|
+| `expense_id`  	|integer   	|not null, foreign key   	|
+|`user_id`   	|integer   	|not null, foreign key  	|
+|`created_at`   	|datetime   	|not null  	|
+|`updated_at`   	|datetime   	|not null  	|
+
+* Will connect all users who are associated with an expense. If the expenses `payer_id` is the `user_id`, that user will be owed the `amount` from the `expenses` table minus his/her split.
+
+# `groups`
+|column name   	|data type   	|details   	|
+|---	|---	|---	|
+|`id`   	|integer   	|not null, primary key   	|
+| `name`  	|string   	|not null  	|
+|`type`   	|string   	|not null  	|
+|`created_at`   	|datetime   	|not null  	|
+|`updated_at`   	|datetime   	|not null  	|
+
+* `type` will just be Home, Trip, Couple, other as on the original site. Will be selected on Home by default on the form when creating a new group
+
+# `group_users`
+|column name   	|data type   	|details   	|
+|---	|---	|---	|
+|`id`   	|integer   	|not null, primary key   	|
+| `group_id`  	|integer   	|not null, foreign key   	|
+|`user_id`   	|integer   	|not null, foreign key  	|
+|`created_at`   	|datetime   	|not null  	|
+|`updated_at`   	|datetime   	|not null  	|
+
+* joins table for all users in a group
+
+
+# `friends`
+|column name   	|data type   	|details   	|
+|---	|---	|---	|
+|`id`   	|integer   	|not null, primary key   	|
+| `user_id`  	|integer   	|not null  	|
+|`friend_id`   	|integer   	|not null  	|
+|`created_at`   	|datetime   	|not null  	|
+|`updated_at`   	|datetime   	|not null  	|
