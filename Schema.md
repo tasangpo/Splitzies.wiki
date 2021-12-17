@@ -40,8 +40,8 @@
 
 * Will connect all users who are associated with an `expense_id`. If the expenses `payer_id` is the `user_id`, that user will be owed the `amount` from the `expenses` table minus his/her split.
 * `split_type` will update balance for that `user_id`
-* `expense_id` foreign key references `expenses` table
-* `user_id` foreign key references `users` table
+* `expense_id` foreign key (indexed) references `expenses` table
+* `user_id` foreign key (indexed) references `users` table
 
 # `groups`
 |column name   	|data type   	|details   	|
@@ -64,8 +64,8 @@
 |`updated_at`   	|datetime   	|not null  	|
 
 * joins table for all `users` in each of the `groups`
-* `group_id` foreign key references `groups` table
-* `user_id` foreign key references `users` table
+* `group_id` foreign key (indexed) references `groups` table
+* `user_id` foreign key (indexed) references `users` table
 
 
 # `friends`
