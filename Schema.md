@@ -9,8 +9,9 @@
 |`created_at`   	|datetime   	|not null  	|
 |`updated_at`   	|datetime   	|not null  	|
 
-* index on name (when adding users to groups, looks for users by name)
-* index on session_token
+* index on `name` (when adding users to `groups`, looks for `users` by name)
+* index on `session_token`
+* index on `email` for login
 
 # `expenses`
 |column name   	|data type   	|details   	|
@@ -33,10 +34,14 @@
 |`id`   	|integer   	|not null, primary key   	|
 | `expense_id`  	|integer   	|not null, foreign key   	|
 |`user_id`   	|integer   	|not null, foreign key  	|
+|`split_type`   	|string   	|not null 	|
 |`created_at`   	|datetime   	|not null  	|
 |`updated_at`   	|datetime   	|not null  	|
 
-* Will connect all users who are associated with an expense. If the expenses `payer_id` is the `user_id`, that user will be owed the `amount` from the `expenses` table minus his/her split.
+* Will connect all users who are associated with an `expense_id`. If the expenses `payer_id` is the `user_id`, that user will be owed the `amount` from the `expenses` table minus his/her split.
+* `split_type` will update balance for that `user_id`
+* `expense_id` foreign key references `expenses` table
+* `user_id` foreign key references `users` table
 
 # `groups`
 |column name   	|data type   	|details   	|
@@ -59,6 +64,8 @@
 |`updated_at`   	|datetime   	|not null  	|
 
 * joins table for all `users` in each of the `groups`
+* `group_id` foreign key references `groups` table
+* `user_id` foreign key references `users` table
 
 
 # `friends`
@@ -69,3 +76,5 @@
 |`friend_id`   	|integer   	|not null  	|
 |`created_at`   	|datetime   	|not null  	|
 |`updated_at`   	|datetime   	|not null  	|
+
+* databasse constraints so `user_id` and `friend_id` pair is unique so people can't friend each other more than once.
