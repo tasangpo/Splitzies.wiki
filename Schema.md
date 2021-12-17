@@ -58,7 +58,7 @@
 |`created_at`   	|datetime   	|not null  	|
 |`updated_at`   	|datetime   	|not null  	|
 
-* joins table for all users in a group
+* joins table for all `users` in each of the `groups`
 
 
 # `friends`
