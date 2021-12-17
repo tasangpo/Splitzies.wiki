@@ -10,3 +10,17 @@
 ### `session`
 * `POST /api/session` - Log in user
 * `DELETE /api/session` - Log out user
+
+### `expenses`
+* `GET /api/expenses` - shows all expenses for logged in user
+* `GET /api/expenses/:id` - show page for a particular expense (show all details: all users associated with that expense and what each person owes)
+* `POST /api/expenses` - creates a new expense
+* `PATCH /api/expenses/:id` - allows for user to edit the bill (form should be same as creating with prefilled info)
+* `DELETE /api/expenses/:id` - deletes the expense entirely for all users associated with it
+
+### `groups`
+* `GET /api/groups` - shows all groups logged in user is associated with
+* `GET /api/groups/:id` - show page for a particular group (show all details: expenses for that group and all users associated with that group)
+* `POST /api/group` - creates a new group
+* `PATCH /api/group/:id` - allows for user to edit the group (form should be same as creating with prefilled info)
+* `DELETE /api/GROUP/:id` - deletes the group entirely for all users associated with it
