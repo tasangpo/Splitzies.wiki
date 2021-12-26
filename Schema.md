@@ -34,13 +34,12 @@
 |`id`   	|integer   	|not null, primary key   	|
 | `expense_id`  	|integer   	|not null, foreign key   	|
 |`user_id`   	|integer   	|not null, foreign key  	|
-|`split_type`   	|string   	|not null 	|
 |`balance`   	|integer   	|not null 	|
 |`created_at`   	|datetime   	|not null  	|
 |`updated_at`   	|datetime   	|not null  	|
 
 * Will connect all users who are associated with an `expense_id`. If the expenses `payer_id` is the `user_id`, that user will be owed the `amount` from the `expenses` table minus his/her split.
-* `split_type` will update balance for that `user_id`
+* `balance` will update balance for that `user_id`
 * `expense_id` foreign key (indexed) references `expenses` table
 * `user_id` foreign key (indexed) references `users` table
 
