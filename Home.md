@@ -4,3 +4,5 @@ Welcome to the Splitzies wiki!
 
 
 [Schema](https://github.com/tasangpo/Splitzies/wiki/Schema)
+
+[Back End Routes](https://github.com/tasangpo/Splitzies/wiki/Backend-Routes)
