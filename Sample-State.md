@@ -19,7 +19,7 @@
          email: "mrdoe@aol.com"
        }
 
-     }
+     },
 
    expenses: {
      1: {
