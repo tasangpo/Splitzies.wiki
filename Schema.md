@@ -35,6 +35,7 @@
 | `expense_id`  	|integer   	|not null, foreign key   	|
 |`user_id`   	|integer   	|not null, foreign key  	|
 |`split_type`   	|string   	|not null 	|
+|`balance`   	|integer   	|not null 	|
 |`created_at`   	|datetime   	|not null  	|
 |`updated_at`   	|datetime   	|not null  	|
 
