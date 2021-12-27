@@ -38,6 +38,39 @@
        payer_id: 3,
        date: 02/05/2021
      }
+   },
+
+   expense_users: {
+     1: {
+       id: 1,
+       expense_id: 1,
+       user_id: 2,
+       balance: -15.00
+     },
+     2: {
+       id: 2,
+       expense_id: 1,
+       user_id: 3,
+       balance: 15.00
+     },
+     3: {
+       id: 3,
+       expense_id: 2,
+       user_id: 3,
+       balance: 40.00
+     },
+     4: {
+       id: 4,
+       expense_id: 2,
+       user_id: 2,
+       balance: -20.00
+     },
+     5: {
+       id: 5,
+       expense_id: 2,
+       user_id: 1,
+       balance: -20.00
+     }
    }
 
 }
