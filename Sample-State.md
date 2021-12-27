@@ -71,7 +71,7 @@
        user_id: 1,
        balance: -20.00
      }
-   }
+   },
    ui: {
         loading: false,
         modal: "signup" // false if no modal is open
