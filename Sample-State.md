@@ -5,13 +5,13 @@
      users: {
        1: {
          id: 1,
-         name: "James Smith",
-         email: "jsmith@aol.com"
+         name: "Randy Marsh",
+         email: "rmarsh@sp.com"
        },
        2: {
          id: 2,
-         name: "Maria Garcia",
-         email: "mgarcia@hotmail.com"
+         name: "Frank Reynolds",
+         email: "warthog@wolfcola.com"
        },
        3: {
          id: 3,
@@ -72,6 +72,43 @@
        balance: -20.00
      }
    },
+
+   groups: {
+     1: {
+       id: 1,
+       name: "Homies",
+       type: "Other"
+     }, 
+     2: {
+       id: 2,
+       name: "Family",
+       type: "Home"
+     }
+   },
+
+   group_users: {
+     1: {
+       id: 1,
+       group_id: 1,
+       user_id: 1
+     }, 
+     2: {
+       id: 2,
+       group_id: 1,
+       user_id: 2
+     },
+     3: {
+       id: 3,
+       group_id: 2,
+       user_id: 1
+     }, 
+     4: {
+       id: 4,
+       group_id: 2,
+       user_id: 3
+     }, 
+   },
+
    ui: {
         loading: false,
         modal: "signup" // false if no modal is open
