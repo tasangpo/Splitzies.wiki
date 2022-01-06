@@ -26,9 +26,7 @@
 * `DELETE /api/groups/:id` - deletes the group entirely for all users associated with it
 
 ### `friends`
-* `GET /api/friends` - shows all friends
-* `GET /api/friends/:id` - displays a friend
-* `POST /api/friends` - add a friend
-* `DELETE /api/friends/:id` - remove a friend
+* `POST /api/friendships` - add a friend
+* `DELETE /api/friendships/` - remove a friend
 
 
