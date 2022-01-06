@@ -109,7 +109,7 @@
      }, 
    },
 
-   friends: {
+   friendships: {
      1: {
        id: 1,
        user_id: 2,
