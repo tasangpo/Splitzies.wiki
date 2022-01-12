@@ -13,16 +13,15 @@ Splitzies is a clone of the website Splitwise. This website allows for users to 
 ## 3. Expenses (3 Days) 
 * User can create an expense
 * User can add people by names for splitting bill/expense
-* User can determine split percentage (evenly by default)
 
-## 4. Groups & Friends (2 Days)
-* User can create a group with a valid name
+## 4. Friends (2 Days)
 * User can add friends
-* Lists groups and friends
+* User can delete friends
+* Friend must be a user in database
 
-## 5. Recent Activities (2 days)
-* Shows users expenses and transactions
-* Displays users transaction with friend or groups
+## 5. Splits/Balances (2 days)
+* Determines how much each person owes for an expense
+* Shows total balance for logged in user & balance relative to each friend
 
 ## 6. Comments (2 Days)
 * Allows user to comment on transaction
