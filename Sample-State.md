@@ -39,7 +39,7 @@
          1: { 
             id: 1, 
             email: "guest_user@demo.com", 
-            name: "Guest User, 
+            name: "Guest User", 
             friendIds: [2,3,4,5,6], 
             expenseIds: [1,2], 
             groupIds: [1] 
@@ -47,11 +47,11 @@
          2: { 
             id: 2, 
             email: "bob_ross@demo.com", 
-            name: "Bob Ross, 
+            name: "Bob Ross", 
             friendIds: [1,3,4,5,6], 
             expenseIds: [1,2], 
             groupIds: [1] 
-         }, 
+         } 
       }
    },
 
