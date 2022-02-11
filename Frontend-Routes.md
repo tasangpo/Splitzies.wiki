@@ -15,12 +15,10 @@
    * `/signup`
       * `SignupForm`
 
-## If logged in:
+## If logged in: (ALL FRONT END ROUTES WILL LEAD TO HOME NAV WHICH HAS A NESTED SWITCH THAT CHANGES ONLY THE CENTER CONSOLE)
    * `dashboard` 
       * landing page when logged in
       * Shows your total balances
-   * `activity` 
-      * Shows most recent activities
    * `all` 
       * Shows every expense
    * `groups/:id` 
